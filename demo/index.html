@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../2.0/app/assets/images/robot_dog.png">
+  <title>AdventureCode — build a maze, code an adventure</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="model.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><h1>AdventureCode</h1><p>Build a maze. Give your hero instructions. See where they lead.</p></div>
+    <img src="../2.0/app/assets/images/robot_dog.png" alt="Roxie, the robot dog" width="110" height="100">
+  </header>
+  <main>
+    <div class="adventure-picker">
+      <label for="adventure">Choose an adventure</label>
+      <select id="adventure"><option value="0">Roxie: first steps</option><option value="1">Roxie: around the corner</option><option value="2">Roxie: repeat a route</option><option value="custom">Create your own maze</option></select>
+    </div>
+    <p id="story"></p>
+    <section id="builder" hidden aria-label="Build your adventure">
+      <div class="choices"><label>Hero <select id="hero"></select></label><label>Goal <select id="target"></select></label><label>Setting <select id="setting"></select></label></div>
+      <fieldset><legend>Choose a tool, then select a square in the maze</legend>
+        <label><input type="radio" name="tool" value="path" checked> Draw paths</label>
+        <label><input type="radio" name="tool" value="wall"> Add walls</label>
+        <label><input type="radio" name="tool" value="start"> Place hero</label>
+        <label><input type="radio" name="tool" value="goal"> Place goal</label>
+      </fieldset>
+      <div class="actions"><button id="save">Save maze on this device</button><button id="load">Load saved maze</button><button id="download">Download maze</button><label class="file-button">Open maze file<input id="upload" type="file" accept="application/json,.json"></label></div>
+    </section>
+    <div class="play-area">
+      <section class="program" aria-labelledby="program-heading">
+        <h2 id="program-heading">Your instructions</h2>
+        <p>Drag arrows from the left into the workspace. Connect them in the order your hero should move.</p>
+        <iframe id="blockly" src="../2.0/app/assets/demo-blockly.html" title="AdventureCode block programming workspace"></iframe>
+        <div class="actions"><button id="run" class="primary" disabled>Run instructions</button><button id="reset">Reset hero</button><button id="clear" disabled>Clear blocks</button><button id="example" disabled>Show an example</button></div>
+      </section>
+      <section class="maze-area" aria-labelledby="maze-heading">
+        <h2 id="maze-heading">Your adventure</h2>
+        <div id="board" class="board" aria-label="Five by five adventure maze"></div>
+        <p id="status" role="status" aria-live="polite">Loading the blocks…</p>
+        <button id="next" hidden>Next adventure</button>
+      </section>
+    </div>
+    <details><summary>About this recovered project</summary><p>AdventureCode was Jaelle Scheuerman’s master’s project. This playable recovery uses the newer <code>rxe1011</code> branch’s artwork, Roxie story, custom blocks, and bundled Blockly. The original tutorial maps were not included in the database snapshot; these three maps are reconstructed examples. The original Rails and Prolog implementations remain in the repository.</p><p>Custom mazes can be saved on this device or downloaded and shared as files. There are no accounts or online uploads in this demonstration.</p></details>
+    <noscript><p>Enable JavaScript to build and play an adventure.</p></noscript>
+  </main>
+  <footer><a href="https://github.com/jaelle/adventurecode">Source code and project history</a></footer>
+</body>
+</html>
