@@ -6,7 +6,9 @@ Build a maze, choose a character, and use code blocks to guide them to a goal. A
 
 The browser-only recovery starts with Roxie, a robot dog who needs help finding the scattered parts of her spaceship. Try three adventures, then create a maze of your own.
 
-From the repository directory, run:
+**Hosted demo:** https://adventurecode.drjaelle.com/
+
+To run it locally, from the repository directory:
 
 ```bash
 python3 -m http.server 8000
@@ -65,3 +67,5 @@ npm run build
 ```
 
 Serve or publish `dist/`. The bundle contains the playable demo and its required artwork, Blockly scripts, and media; it excludes the historical server/database files. It works under a repository subpath as well as at a domain root.
+
+GitHub Pages publishes the `dist/` bundle automatically when changes reach `master`, using `.github/workflows/pages.yml`. The custom domain is configured in the repository’s Pages settings.
