@@ -21,7 +21,7 @@ Open **http://localhost:8000/demo/**. No database, Prolog installation, package 
 
 ## What was recovered
 
-The recovery starts from **`rxe1011`**, the newer June 2015 branch, rather than the older `master` snapshot. It reuses the original artwork, Roxie story, custom movement/repeat blocks, and bundled Blockly release. Blockly has **not** been upgraded.
+The demo reuses the original artwork, Roxie story, custom movement/repeat blocks, and bundled Blockly release. Blockly has **not** been upgraded.
 
 The original tutorial pages depended on database records that are missing from the included SQL snapshot. The three playable tutorial maps are **reconstructed examples**, based on the preserved progression from directional instructions to loops. They are not claimed to be the original levels.
 
