@@ -1,0 +1,1 @@
+The `media/` files are preserved Blockly media copied from the bundled Blockly snapshot in `jaelle/blockly-page-editor`, to accompany the historical Blockly scripts already included in AdventureCode. Their accompanying Apache license is preserved as `BLOCKLY-COPYING`. The recovery does not fetch a new Blockly release or runtime assets from a CDN.

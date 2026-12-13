@@ -1,0 +1,12 @@
+{
+  "name": "adventurecode-recovery",
+  "private": true,
+  "scripts": {
+    "test": "node tests/model.test.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "build": "node scripts/build-demo.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

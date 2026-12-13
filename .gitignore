@@ -1,2 +1,6 @@
 .c9
 /2.0/app/db_config.pl
+.DS_Store
+node_modules/
+dist/
+test-results/
